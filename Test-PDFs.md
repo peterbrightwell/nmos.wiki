@@ -4,4 +4,4 @@ Here is a link to the JT-NM RA PDF:
 
 and here is a link to it locally:
 
-<jtnmra.pdf>
+[jtnmra.pdf]
