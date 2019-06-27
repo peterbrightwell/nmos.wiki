@@ -7,4 +7,4 @@ Here is a link to the JT-NM RA PDF:
 
 <b>this is bold</b>
 
-<a target="_blank" href="assets/jtnmra.pdf">Try this too!</a>
+<a type="application/pdf" href="assets/jtnmra.pdf">Try this too!</a>
